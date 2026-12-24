@@ -1,4 +1,4 @@
-name: Yayınla
+name: Deploy to GitHub Pages
 
 on:
   push:
