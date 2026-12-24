@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+# Telefon numarasi ve eski adres iceren eski CV yanlislikla yayinlanmasin.
+# Guncel CV icin baska bir dosya adi kullan (ornegin cv-erdem-aksoy.pdf).
+public/erdem-aksoy-cv.pdf
